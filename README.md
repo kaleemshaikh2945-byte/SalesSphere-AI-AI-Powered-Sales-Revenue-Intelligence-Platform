@@ -1,0 +1,2 @@
+# SalesSphere-AI-AI-Powered-Sales-Revenue-Intelligence-Platform
+SalesSphere AI is a data analytics project that helps businesses analyse sales, revenue, profit, customer behaviour and product performance through interactive dashboards. It also includes an AI chatbot to generate insights and support better business decisions.  Technologies: Python, SQL, Excel, Power BI, DAX, Pandas and AI/LLM Integration.
